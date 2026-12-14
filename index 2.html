@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#32101d">
+<title>Marie-Josée & Levry — Traditional Wedding</title>
+<style>
+:root{--wine:#24100f;--wine2:#421b16;--gold:#d7ad52;--cream:#fff4dc;--muted:#e7d4ad;--green:#234735;--red:#9d382b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#100b08;color:var(--cream);font-family:Georgia,'Times New Roman',serif}
+a{color:inherit;text-decoration:none}
+.page{max-width:520px;margin:auto;overflow:hidden;background:var(--wine);box-shadow:0 0 70px #0008;border-left:5px solid #9d382b;border-right:5px solid #d7ad52}
+.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:58px 25px;position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 35%,#65402a 0,#3c2117 48%,#170e0a 100%)}
+.hero:before,.hero:after{content:"";position:absolute;inset:18px;border:2px solid #d7ad52;pointer-events:none}
+.hero:after{inset:29px;border:1px solid #d7ad5277}
+.pattern{position:absolute;inset:0;opacity:.22;pointer-events:none;background-image:repeating-linear-gradient(45deg,transparent 0 11px,#d7ad52 12px 14px,transparent 15px 27px),repeating-linear-gradient(-45deg,transparent 0 11px,#9d382b 12px 14px,transparent 15px 27px),repeating-linear-gradient(90deg,transparent 0 39px,#d7ad5244 40px 42px);mask-image:linear-gradient(to bottom,#000,transparent 95%)}
+.hero-content{position:relative;z-index:1;animation:rise 1.2s ease both}
+
+.akan-mark{width:86px;height:86px;margin:0 auto 22px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;position:relative;color:var(--gold);font-size:43px;box-shadow:0 0 0 6px #d7ad5220,0 0 0 10px #d7ad5210}
+.akan-mark:before,.akan-mark:after{content:"◆";position:absolute;color:#c45a3c;font-size:12px}
+.akan-mark:before{top:-8px;left:35px}.akan-mark:after{bottom:-8px;right:35px}
+.textile-band{height:13px;background:repeating-linear-gradient(90deg,#9d382b 0 12px,#d7ad52 12px 24px,#234735 24px 36px,#17100b 36px 48px);border-top:2px solid #d7ad52;border-bottom:2px solid #d7ad52}
+.ornament{color:var(--gold);font-size:19px;letter-spacing:.35em;margin:8px 0 18px}
+
+.eyebrow{font:600 11px/1.5 Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(42px,11vw,65px);line-height:.98;font-weight:400;margin:27px 0 14px;color:#fff2d8}
+.amp{display:block;font-style:italic;font-size:30px;color:var(--gold);margin:8px}
+.subtitle{font:11px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:var(--muted);margin-top:25px}
+.date{font-size:25px;color:var(--gold);letter-spacing:.08em;margin:13px 0 0}
+.scroll{margin-top:48px;font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);animation:pulse 2s infinite}
+section{padding:66px 28px;text-align:center;position:relative;border-top:7px solid transparent;border-image:repeating-linear-gradient(90deg,#9d382b 0 13px,#d7ad52 13px 26px,#234735 26px 39px,#24100f 39px 52px) 7}
+section:nth-of-type(odd){background:linear-gradient(145deg,#432018,#2b120f 65%,#1e100c)}
+section:nth-of-type(even){background:linear-gradient(145deg,#1d1710,#302015 55%,#1c100d)}
+.kicker{font:10px Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+h2{font-size:34px;font-weight:400;line-height:1.12;margin:13px 0 20px;color:#fff1d5}
+.rule{width:76px;height:3px;background:repeating-linear-gradient(90deg,#9d382b 0 10px,#d7ad52 10px 20px,#234735 20px 30px);margin:20px auto 24px}
+.intro{font-size:17px;line-height:1.65;color:#f2e5d0}
+.date-card{border:2px solid #d7ad52;padding:30px 15px;margin-top:25px;background:linear-gradient(135deg,#9d382b22,#d7ad5210);position:relative;outline:1px solid #d7ad5266;outline-offset:6px}
+.day{font:11px Arial,sans-serif;letter-spacing:.25em;color:var(--gold);text-transform:uppercase}
+.big-date{font-size:43px;margin:10px 0;color:#fff1d5}
+.year{font:12px Arial,sans-serif;letter-spacing:.3em;color:var(--muted)}
+.events{list-style:none;padding:0;margin:28px 0 0;text-align:left}
+.events li{display:flex;gap:15px;align-items:flex-start;padding:15px 0;border-bottom:1px solid #d7ad5233;font-size:16px;line-height:1.4}
+.events li:before{content:"✥";color:var(--gold);font-size:16px;margin-top:1px}
+.place{font-size:25px;color:var(--gold);margin:16px 0 8px}
+.small{font:13px/1.7 Arial,sans-serif;color:var(--muted)}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;margin:12px 5px 0;padding:15px 20px;min-height:48px;border:1px solid var(--gold);background:var(--gold);color:#2c1019;font:700 11px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;transition:.25s}
+.btn:hover{background:transparent;color:var(--gold);transform:translateY(-2px)}
+.btn.outline{background:transparent;color:var(--gold)}
+.btn.outline:hover{background:var(--gold);color:#2c1019}
+.phone{display:block;color:#fff0d1;font:16px Arial,sans-serif;line-height:1.9;margin:17px 0}
+.inspiration{margin:25px 0 0;padding:24px 16px;border:1px dashed #d7ad5288;color:var(--muted);font:13px/1.7 Arial,sans-serif}
+.final{background:radial-gradient(ellipse at center,#674027,#24110d);padding:82px 28px;border-top:9px solid transparent;border-image:repeating-linear-gradient(90deg,#9d382b 0 13px,#d7ad52 13px 26px,#234735 26px 39px,#24100f 39px 52px) 9}
+.final h2{font-size:38px}
+.signature{font-size:26px;color:var(--gold);margin-top:27px}
+footer{padding:18px;text-align:center;background:#180910;color:#bca88b;font:9px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.reveal.visible{opacity:1;transform:none}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes pulse{50%{opacity:.45}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<main class="page">
+<header class="hero">
+  <div class="pattern"></div>
+  <div class="hero-content">
+    <div class="akan-mark" aria-label="Ornement inspiré des symboles Akan">✥</div>
+    <div class="eyebrow">Une célébration d'amour & de tradition</div>
+    <div class="subtitle">Traditional Wedding</div>
+    <h1>Marie-Josée<span class="amp">&</span>Levry</h1>
+    <div class="rule"></div>
+    <div class="eyebrow">Save the date</div>
+    <div class="date">30 · 01 · 2027</div>
+    <div class="scroll">Faites défiler pour découvrir ↓</div>
+  </div>
+</header>
+
+<div class="textile-band" aria-hidden="true"></div>
+<section class="reveal">
+  <div class="kicker">Tradition · Famille · Héritage</div>
+  <div class="ornament">✥　◆　✥</div>
+  <div class="kicker">Le grand jour approche</div>
+  <h2>Deux familles,<br>une belle union.</h2>
+  <div class="rule"></div>
+  <p class="intro">Marie-Josée & Levry seraient honorés de vous compter parmi eux pour célébrer leur union dans la joie, le partage et la tradition.</p>
+  <div class="date-card">
+    <div class="day">Samedi</div>
+    <div class="big-date">30 janvier</div>
+    <div class="year">2 0 2 7</div>
+  </div>
+</section>
+
+<div class="textile-band" aria-hidden="true"></div>
+<section class="reveal">
+  <div class="kicker">Les temps forts</div>
+  <div class="ornament">◆　✥　◆</div>
+  <h2>Déroulé de la cérémonie</h2>
+  <div class="rule"></div>
+  <ul class="events">
+    <li>Accueil des familles</li>
+    <li>Pourparlers et remise de la dot</li>
+    <li>Réception</li>
+    <li>Accueil des mariés</li>
+    <li>Bal poussière</li>
+    <li>Fin de la cérémonie</li>
+  </ul>
+</section>
+
+<div class="textile-band" aria-hidden="true"></div>
+<section class="reveal">
+  <div class="kicker">Le lieu du rassemblement</div>
+  <div class="ornament">✥　◆　✥</div>
+  <h2>Le lieu de célébration</h2>
+  <div class="place">JARDIN KALY</div>
+  <p class="small">Nous avons hâte de partager ce moment avec vous.</p>
+  <a class="btn" href="https://maps.app.goo.gl/9a3oUhEd8ajQQ8Kj6?g_st=iw" target="_blank" rel="noopener">⌖ Voir l'itinéraire</a>
+</section>
+
+<div class="textile-band" aria-hidden="true"></div>
+<section class="reveal">
+  <div class="kicker">Parure & tradition</div>
+  <div class="ornament">◆　✥　◆</div>
+  <h2>Dress code</h2>
+  <div class="rule"></div>
+  <p class="intro">Un pagne est disponible pour l'uniforme.</p>
+  <p class="small">Pour vous le procurer, veuillez contacter les numéros suivants :</p>
+  <a class="phone" href="tel:+2250707849588">+225 07 07 84 95 88</a>
+  <a class="phone" href="tel:+2250703949400">+225 07 03 94 94 00</a>
+  <a class="btn outline" href="https://wa.me/2250707849588" target="_blank" rel="noopener">Contacter pour le pagne</a>
+</section>
+
+<div class="textile-band" aria-hidden="true"></div>
+<section class="reveal">
+  <div class="kicker">Inspiration vestimentaire</div>
+  <div class="ornament">✥　◆　✥</div>
+  <h2>Outfit inspiration</h2>
+  <div class="rule"></div>
+  <p class="intro">Pour celles et ceux qui souhaitent nous faire plaisir…</p>
+  <div class="inspiration">Les inspirations vestimentaires seront ajoutées ici.</div>
+</section>
+
+<div class="textile-band" aria-hidden="true"></div>
+<section class="reveal">
+  <div class="kicker">La famille vous attend</div>
+  <div class="ornament">◆　✥　◆</div>
+  <h2>Confirmez votre présence</h2>
+  <div class="rule"></div>
+  <p class="intro">Merci de nous confirmer votre présence afin de partager ensemble cette journée inoubliable.</p>
+  <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf6e4NT3VLvdvJ_wQ1v9jPW2y6_DoHZvYZMdRT3CrUzDKIiLw/viewform?usp=header" target="_blank" rel="noopener">Je confirme ma présence →</a>
+</section>
+
+<div class="textile-band" aria-hidden="true"></div>
+<section class="final reveal">
+  <div class="kicker">Avec tout notre cœur</div>
+  <h2>Merci d'être<br>à nos côtés.</h2>
+  <div class="rule"></div>
+  <p class="intro">Votre présence à nos côtés rendra cette cérémonie encore plus précieuse.</p>
+  <div class="signature">Marie-Josée & Levry</div>
+</section>
+<footer>Marie-Josée & Levry · 30 janvier 2027</footer>
+</main>
+<script>
+const items=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){
+ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
+  if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}
+ }),{threshold:.12});
+ items.forEach(item=>observer.observe(item));
+}else{items.forEach(item=>item.classList.add('visible'))}
+</script>
+</body>
+</html>
