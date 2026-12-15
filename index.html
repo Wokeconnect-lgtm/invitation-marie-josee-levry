@@ -3,75 +3,143 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#32101d">
-<title>Marie-Josée & Levry — Traditional Wedding</title>
+<meta name="theme-color" content="#523576">
+<title>Levry & Marie-Josée — Traditional Wedding</title>
 <style>
-:root{--wine:#24100f;--wine2:#421b16;--gold:#d7ad52;--cream:#fff4dc;--muted:#e7d4ad;--green:#234735;--red:#9d382b}
+:root{--wine:#523576;--wine2:#3b2850;--gold:#FF7B21;--cream:#F6B5D2;--muted:#F6B5D2;--green:#523576;--red:#CF357A}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#100b08;color:var(--cream);font-family:Georgia,'Times New Roman',serif}
+body{margin:0;background:#241632;color:var(--cream);font-family:Georgia,'Times New Roman',serif}
 a{color:inherit;text-decoration:none}
-.page{max-width:520px;margin:auto;overflow:hidden;background:var(--wine);box-shadow:0 0 70px #0008;border-left:5px solid #9d382b;border-right:5px solid #d7ad52}
-.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:58px 25px;position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 35%,#65402a 0,#3c2117 48%,#170e0a 100%)}
-.hero:before,.hero:after{content:"";position:absolute;inset:18px;border:2px solid #d7ad52;pointer-events:none}
-.hero:after{inset:29px;border:1px solid #d7ad5277}
-.pattern{position:absolute;inset:0;opacity:.22;pointer-events:none;background-image:repeating-linear-gradient(45deg,transparent 0 11px,#d7ad52 12px 14px,transparent 15px 27px),repeating-linear-gradient(-45deg,transparent 0 11px,#9d382b 12px 14px,transparent 15px 27px),repeating-linear-gradient(90deg,transparent 0 39px,#d7ad5244 40px 42px);mask-image:linear-gradient(to bottom,#000,transparent 95%)}
+.page{max-width:520px;margin:auto;overflow:hidden;background:var(--wine);box-shadow:0 0 70px #0008;border-left:5px solid #CF357A;border-right:5px solid #FF7B21}
+.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:58px 25px;position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 35%,#70466e 0,#523576 48%,#241632 100%)}
+.hero:before,.hero:after{content:"";position:absolute;inset:18px;border:2px solid #FF7B21;pointer-events:none}
+.hero:after{inset:29px;border:1px solid #FF7B2177}
+.pattern{position:absolute;inset:0;opacity:.22;pointer-events:none;background-image:repeating-linear-gradient(45deg,transparent 0 11px,#FF7B21 12px 14px,transparent 15px 27px),repeating-linear-gradient(-45deg,transparent 0 11px,#CF357A 12px 14px,transparent 15px 27px),repeating-linear-gradient(90deg,transparent 0 39px,#FF7B2144 40px 42px);mask-image:linear-gradient(to bottom,#000,transparent 95%)}
 .hero-content{position:relative;z-index:1;animation:rise 1.2s ease both}
 
-.akan-mark{width:86px;height:86px;margin:0 auto 22px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;position:relative;color:var(--gold);font-size:43px;box-shadow:0 0 0 6px #d7ad5220,0 0 0 10px #d7ad5210}
+.akan-mark{width:86px;height:86px;margin:0 auto 22px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;position:relative;color:var(--gold);font-size:43px;box-shadow:0 0 0 6px #FF7B2120,0 0 0 10px #FF7B2110}
 .akan-mark:before,.akan-mark:after{content:"◆";position:absolute;color:#c45a3c;font-size:12px}
 .akan-mark:before{top:-8px;left:35px}.akan-mark:after{bottom:-8px;right:35px}
-.textile-band{height:13px;background:repeating-linear-gradient(90deg,#9d382b 0 12px,#d7ad52 12px 24px,#234735 24px 36px,#17100b 36px 48px);border-top:2px solid #d7ad52;border-bottom:2px solid #d7ad52}
+.textile-band{height:13px;background:repeating-linear-gradient(90deg,#CF357A 0 12px,#FF7B21 12px 24px,#523576 24px 36px,#17100b 36px 48px);border-top:2px solid #FF7B21;border-bottom:2px solid #FF7B21}
 .ornament{color:var(--gold);font-size:19px;letter-spacing:.35em;margin:8px 0 18px}
 
 .eyebrow{font:600 11px/1.5 Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}
-h1{font-size:clamp(42px,11vw,65px);line-height:.98;font-weight:400;margin:27px 0 14px;color:#fff2d8}
+h1{font-size:clamp(42px,11vw,65px);line-height:.98;font-weight:400;margin:27px 0 14px;color:#FBE5F0}
 .amp{display:block;font-style:italic;font-size:30px;color:var(--gold);margin:8px}
 .subtitle{font:11px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:var(--muted);margin-top:25px}
 .date{font-size:25px;color:var(--gold);letter-spacing:.08em;margin:13px 0 0}
 .scroll{margin-top:48px;font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);animation:pulse 2s infinite}
-section{padding:66px 28px;text-align:center;position:relative;border-top:7px solid transparent;border-image:repeating-linear-gradient(90deg,#9d382b 0 13px,#d7ad52 13px 26px,#234735 26px 39px,#24100f 39px 52px) 7}
-section:nth-of-type(odd){background:linear-gradient(145deg,#432018,#2b120f 65%,#1e100c)}
-section:nth-of-type(even){background:linear-gradient(145deg,#1d1710,#302015 55%,#1c100d)}
+section{padding:66px 28px;text-align:center;position:relative;border-top:7px solid transparent;border-image:repeating-linear-gradient(90deg,#CF357A 0 13px,#FF7B21 13px 26px,#523576 26px 39px,#523576 39px 52px) 7}
+section:nth-of-type(odd){background:linear-gradient(145deg,#653b78 0%,#523576 58%,#3d285e 100%)}
+section:nth-of-type(even){background:linear-gradient(145deg,#47245f 0%,#65305f 58%,#523576 100%)}
 .kicker{font:10px Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
-h2{font-size:34px;font-weight:400;line-height:1.12;margin:13px 0 20px;color:#fff1d5}
-.rule{width:76px;height:3px;background:repeating-linear-gradient(90deg,#9d382b 0 10px,#d7ad52 10px 20px,#234735 20px 30px);margin:20px auto 24px}
-.intro{font-size:17px;line-height:1.65;color:#f2e5d0}
-.date-card{border:2px solid #d7ad52;padding:30px 15px;margin-top:25px;background:linear-gradient(135deg,#9d382b22,#d7ad5210);position:relative;outline:1px solid #d7ad5266;outline-offset:6px}
+h2{font-size:34px;font-weight:400;line-height:1.12;margin:13px 0 20px;color:#FBE5F0}
+.rule{width:76px;height:3px;background:repeating-linear-gradient(90deg,#CF357A 0 10px,#FF7B21 10px 20px,#523576 20px 30px);margin:20px auto 24px}
+.intro{font-size:17px;line-height:1.65;color:#F6B5D2}
+.date-card{border:2px solid #FF7B21;padding:30px 15px;margin-top:25px;background:linear-gradient(135deg,#CF357A22,#FF7B2110);position:relative;outline:1px solid #FF7B2166;outline-offset:6px}
 .day{font:11px Arial,sans-serif;letter-spacing:.25em;color:var(--gold);text-transform:uppercase}
-.big-date{font-size:43px;margin:10px 0;color:#fff1d5}
+.big-date{font-size:43px;margin:10px 0;color:#FBE5F0}
 .year{font:12px Arial,sans-serif;letter-spacing:.3em;color:var(--muted)}
 .events{list-style:none;padding:0;margin:28px 0 0;text-align:left}
-.events li{display:flex;gap:15px;align-items:flex-start;padding:15px 0;border-bottom:1px solid #d7ad5233;font-size:16px;line-height:1.4}
+.events li{display:flex;gap:15px;align-items:flex-start;padding:15px 0;border-bottom:1px solid #FF7B2133;font-size:16px;line-height:1.4}
 .events li:before{content:"✥";color:var(--gold);font-size:16px;margin-top:1px}
 .place{font-size:25px;color:var(--gold);margin:16px 0 8px}
 .small{font:13px/1.7 Arial,sans-serif;color:var(--muted)}
-.btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;margin:12px 5px 0;padding:15px 20px;min-height:48px;border:1px solid var(--gold);background:var(--gold);color:#2c1019;font:700 11px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;transition:.25s}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;margin:12px 5px 0;padding:15px 20px;min-height:48px;border:1px solid var(--gold);background:var(--gold);color:#523576;font:700 11px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;transition:.25s}
 .btn:hover{background:transparent;color:var(--gold);transform:translateY(-2px)}
 .btn.outline{background:transparent;color:var(--gold)}
-.btn.outline:hover{background:var(--gold);color:#2c1019}
-.phone{display:block;color:#fff0d1;font:16px Arial,sans-serif;line-height:1.9;margin:17px 0}
-.inspiration{margin:25px 0 0;padding:24px 16px;border:1px dashed #d7ad5288;color:var(--muted);font:13px/1.7 Arial,sans-serif}
-.final{background:radial-gradient(ellipse at center,#674027,#24110d);padding:82px 28px;border-top:9px solid transparent;border-image:repeating-linear-gradient(90deg,#9d382b 0 13px,#d7ad52 13px 26px,#234735 26px 39px,#24100f 39px 52px) 9}
+.btn.outline:hover{background:var(--gold);color:#523576}
+.phone{display:block;color:#F6B5D2;font:16px Arial,sans-serif;line-height:1.9;margin:17px 0}
+.inspiration{margin:25px 0 0;padding:24px 16px;border:1px dashed #FF7B2188;color:var(--muted);font:13px/1.7 Arial,sans-serif}
+.final{background:radial-gradient(ellipse at center,#8b3d78,#3b2457);padding:82px 28px;border-top:9px solid transparent;border-image:repeating-linear-gradient(90deg,#CF357A 0 13px,#FF7B21 13px 26px,#523576 26px 39px,#523576 39px 52px) 9}
 .final h2{font-size:38px}
 .signature{font-size:26px;color:var(--gold);margin-top:27px}
-footer{padding:18px;text-align:center;background:#180910;color:#bca88b;font:9px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+footer{padding:18px;text-align:center;background:#241632;color:#F6B5D2;font:9px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
 .reveal.visible{opacity:1;transform:none}
 @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 @keyframes pulse{50%{opacity:.45}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* Motifs géométriques inspirés des ornements Akan et des bandes Kente */
+.page{position:relative;background-color:var(--wine)}
+.page:before,.page:after{content:"";position:fixed;top:0;bottom:0;width:5px;z-index:10;pointer-events:none;background:repeating-linear-gradient(135deg,#FF7B21 0 5px,#CF357A 5px 10px,#523576 10px 15px,#F6B5D2 15px 20px)}
+.page:before{left:max(0px,calc((100vw - 520px)/2))}.page:after{right:max(0px,calc((100vw - 520px)/2))}
+.hero{overflow:hidden;background:radial-gradient(ellipse at 50% 34%,#8c4b82 0%,#653b78 35%,#523576 70%,#302044 100%)}
+.hero:before{border:2px solid #FF7B21;box-shadow:inset 0 0 0 7px #CF357A33,0 0 30px #FF7B2133}
+.pattern{opacity:.3;background-image:repeating-linear-gradient(45deg,transparent 0 12px,#FF7B21 13px 15px,transparent 16px 29px),repeating-linear-gradient(-45deg,transparent 0 12px,#F6B5D2 13px 15px,transparent 16px 29px),repeating-linear-gradient(90deg,transparent 0 38px,#CF357A 39px 42px,transparent 43px 76px);mask-image:linear-gradient(to bottom,#000,transparent 100%)}
+.akan-mark{animation:medallionIn 1.4s cubic-bezier(.2,.8,.2,1) both,medallionGlow 4s ease-in-out 1.4s infinite;}
+.akan-mark:before,.akan-mark:after{color:#F6B5D2;font-size:15px}
+.textile-band{height:18px;position:relative;background:repeating-linear-gradient(90deg,#CF357A 0 9px,#FF7B21 9px 18px,#F6B5D2 18px 27px,#523576 27px 36px,#8d4b80 36px 45px);border-top:2px solid #FF7B21;border-bottom:2px solid #F6B5D2;box-shadow:0 4px 12px #160d2433}
+.textile-band:after{content:"";position:absolute;inset:2px 0;background:repeating-linear-gradient(45deg,transparent 0 9px,#24163299 10px 12px,transparent 13px 18px);opacity:.7}
+.ornament{color:#FFB15F;text-shadow:0 0 12px #FF7B2155;animation:ornamentFloat 5s ease-in-out infinite}
+.rule{height:4px;border-radius:3px;box-shadow:0 0 12px #FF7B2144}
+.date-card{box-shadow:0 14px 36px #24163255,inset 0 0 25px #CF357A18;animation:cardBreath 5s ease-in-out infinite}
+.events li{border-bottom:1px solid #F6B5D244;transition:transform .35s ease,color .35s ease,padding-left .35s ease}
+.events li:hover{transform:translateX(6px);padding-left:7px;color:#fff}
+.events li:before{content:"✥";text-shadow:0 0 10px #FF7B2177}
+.btn{box-shadow:0 8px 22px #24163244}.btn:hover{box-shadow:0 12px 28px #24163266}
+.motif-strip{display:flex;justify-content:center;align-items:center;gap:clamp(9px,3vw,18px);margin:30px auto 4px;padding:17px 10px;max-width:330px;border-top:1px solid #FF7B21;border-bottom:1px solid #FF7B21;background:repeating-linear-gradient(45deg,#CF357A22 0 8px,transparent 8px 16px),repeating-linear-gradient(-45deg,#FF7B2118 0 8px,transparent 8px 16px)}
+.motif-strip span{display:grid;place-items:center;width:34px;height:34px;border:1px solid #FFB15F;color:#FFB15F;font-size:19px;transform:rotate(45deg);animation:motifBob 3.5s ease-in-out infinite}
+.motif-strip span:nth-child(even){animation-delay:.4s;background:#CF357A22}.motif-strip span:nth-child(3n){color:#F6B5D2;border-color:#F6B5D2}
+.motif-strip span{line-height:1}.motif-strip span:nth-child(odd){border-radius:2px}
+.hero-content .eyebrow,.hero-content .subtitle,.hero-content h1,.hero-content .rule,.hero-content .date,.hero-content .scroll{animation:rise 1s both}
+.hero-content .eyebrow{animation-delay:.12s}.hero-content .subtitle{animation-delay:.25s}.hero-content h1{animation-delay:.38s}.hero-content .rule{animation-delay:.5s}.hero-content .date{animation-delay:.62s}.hero-content .scroll{animation-delay:.8s}
+.reveal{transform:translateY(35px) scale(.985);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.75,.25,1)}
+.reveal.visible{transform:translateY(0) scale(1)}
+.reveal.visible .events li{animation:eventIn .55s both}
+.reveal.visible .events li:nth-child(2){animation-delay:.08s}.reveal.visible .events li:nth-child(3){animation-delay:.16s}.reveal.visible .events li:nth-child(4){animation-delay:.24s}.reveal.visible .events li:nth-child(5){animation-delay:.32s}.reveal.visible .events li:nth-child(6){animation-delay:.4s}
+.signature{display:inline-block;position:relative;padding:0 15px;animation:signatureGlow 4s ease-in-out infinite}
+.signature:before,.signature:after{content:"✥";position:absolute;top:50%;transform:translateY(-50%);font-size:13px;color:#F6B5D2}.signature:before{left:-9px}.signature:after{right:-9px}
+.audio-control{transition:transform .25s ease,box-shadow .25s ease}.audio-control:hover{transform:translateY(-3px);box-shadow:0 9px 28px #0009}
+@keyframes medallionIn{from{opacity:0;transform:scale(.55) rotate(-35deg)}to{opacity:1;transform:scale(1) rotate(0)}}
+@keyframes medallionGlow{0%,100%{box-shadow:0 0 0 6px #FF7B2120,0 0 0 10px #FF7B2110,0 0 18px #FF7B2133}50%{box-shadow:0 0 0 8px #FF7B2128,0 0 0 15px #FF7B2118,0 0 28px #CF357A66}}
+@keyframes ornamentFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes cardBreath{0%,100%{box-shadow:0 14px 36px #24163255,inset 0 0 25px #CF357A18}50%{box-shadow:0 18px 42px #24163277,inset 0 0 34px #CF357A28}}
+@keyframes motifBob{0%,100%{transform:translateY(0) rotate(45deg)}50%{transform:translateY(-5px) rotate(45deg)}}
+@keyframes eventIn{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:translateX(0)}}
+@keyframes signatureGlow{0%,100%{text-shadow:0 0 0 #FF7B2100}50%{text-shadow:0 0 14px #FF7B2188}}
+
+@media(max-width:560px){.page:before{left:0}.page:after{right:0}.hero{padding:55px 23px}.motif-strip{gap:10px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}.reveal .events li{opacity:1;transform:none}}
+
+.audio-control{position:fixed;right:18px;bottom:18px;z-index:20;border:1px solid var(--gold);background:#523576ee;color:var(--cream);border-radius:999px;padding:12px 16px;font:600 13px Arial,sans-serif;box-shadow:0 5px 24px #0008;cursor:pointer;backdrop-filter:blur(8px)}
+.audio-control:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+.audio-control .audio-icon{color:var(--gold);margin-right:7px}
+
+/* Emblèmes décoratifs originaux inspirés de la planche de référence Akan */
+.page{position:relative}
+section,.hero{overflow:hidden}
+.akan-watermark{position:absolute;z-index:0;pointer-events:none;width:clamp(112px,34vw,190px);height:auto;opacity:.19;filter:drop-shadow(0 0 14px #ff7b2140);mix-blend-mode:screen;animation:akanDrift 14s ease-in-out infinite;}
+.akan-watermark.left{left:-32px;top:16%;transform:rotate(-9deg)}
+.akan-watermark.right{right:-32px;bottom:9%;transform:rotate(10deg);animation-delay:-5s;animation-direction:alternate-reverse}
+.akan-watermark.small{width:clamp(82px,23vw,132px);opacity:.15}
+.hero .akan-watermark{width:clamp(115px,33vw,175px);opacity:.28;}
+.hero .akan-watermark.left{left:0;top:10%}.hero .akan-watermark.right{right:0;bottom:12%}
+.akan-mark{animation:medallionIn 1.1s cubic-bezier(.2,.8,.2,1) both,medallionGlow 4s ease-in-out 1.1s infinite;}
+.akan-mark img{width:58px;height:58px;object-fit:contain;animation:akanSpin 24s linear infinite;}
+.symbol-divider{display:flex;align-items:center;justify-content:center;gap:18px;margin:24px auto 5px;position:relative;z-index:1}
+.symbol-divider img{width:48px;height:48px;object-fit:contain;filter:drop-shadow(0 0 8px #ff7b2166);animation:akanPulse 4s ease-in-out infinite}
+.symbol-divider img:nth-child(2){animation-delay:-1.3s}
+section>*:not(.akan-watermark),.hero-content{position:relative;z-index:1}
+@keyframes akanDrift{0%,100%{translate:0 0;rotate:-4deg;scale:1}50%{translate:8px -13px;rotate:4deg;scale:1.045}}
+@keyframes akanSpin{to{transform:rotate(360deg)}}
+@keyframes akanPulse{0%,100%{opacity:.65;scale:.92}50%{opacity:1;scale:1.12}}
+@media(prefers-reduced-motion:reduce){.akan-watermark,.akan-mark img,.symbol-divider img{animation:none!important}}
+
 </style>
 </head>
 <body>
 <main class="page">
 <header class="hero">
   <div class="pattern"></div>
+  <img class="akan-watermark left" src="motifs/akan-1.png" alt="" aria-hidden="true">
+  <img class="akan-watermark right" src="motifs/akan-4.png" alt="" aria-hidden="true">
   <div class="hero-content">
-    <div class="akan-mark" aria-label="Ornement inspiré des symboles Akan">✥</div>
+    <div class="akan-mark" aria-label="Motif traditionnel Akan"><img src="motifs/akan-2.png" alt=""></div>
     <div class="eyebrow">Une célébration d'amour & de tradition</div>
     <div class="subtitle">Traditional Wedding</div>
-    <h1>Marie-Josée<span class="amp">&</span>Levry</h1>
+    <h1>Levry<span class="amp">&</span>Marie-Josée</h1>
     <div class="rule"></div>
     <div class="eyebrow">Save the date</div>
     <div class="date">30 · 01 · 2027</div>
@@ -81,12 +149,14 @@ footer{padding:18px;text-align:center;background:#180910;color:#bca88b;font:9px 
 
 <div class="textile-band" aria-hidden="true"></div>
 <section class="reveal">
+  <img class="akan-watermark left" src="motifs/akan-1.png" alt="" aria-hidden="true">
+  <img class="akan-watermark right small" src="motifs/akan-4.png" alt="" aria-hidden="true">
   <div class="kicker">Tradition · Famille · Héritage</div>
   <div class="ornament">✥　◆　✥</div>
   <div class="kicker">Le grand jour approche</div>
   <h2>Deux familles,<br>une belle union.</h2>
   <div class="rule"></div>
-  <p class="intro">Marie-Josée & Levry seraient honorés de vous compter parmi eux pour célébrer leur union dans la joie, le partage et la tradition.</p>
+  <p class="intro">Levry & Marie-Josée seraient honorés de vous compter parmi eux pour célébrer leur union dans la joie, le partage et la tradition.</p>
   <div class="date-card">
     <div class="day">Samedi</div>
     <div class="big-date">30 janvier</div>
@@ -96,6 +166,8 @@ footer{padding:18px;text-align:center;background:#180910;color:#bca88b;font:9px 
 
 <div class="textile-band" aria-hidden="true"></div>
 <section class="reveal">
+  <img class="akan-watermark left" src="motifs/akan-2.png" alt="" aria-hidden="true">
+  <img class="akan-watermark right small" src="motifs/akan-5.png" alt="" aria-hidden="true">
   <div class="kicker">Les temps forts</div>
   <div class="ornament">◆　✥　◆</div>
   <h2>Déroulé de la cérémonie</h2>
@@ -112,6 +184,8 @@ footer{padding:18px;text-align:center;background:#180910;color:#bca88b;font:9px 
 
 <div class="textile-band" aria-hidden="true"></div>
 <section class="reveal">
+  <img class="akan-watermark left" src="motifs/akan-3.png" alt="" aria-hidden="true">
+  <img class="akan-watermark right small" src="motifs/akan-6.png" alt="" aria-hidden="true">
   <div class="kicker">Le lieu du rassemblement</div>
   <div class="ornament">✥　◆　✥</div>
   <h2>Le lieu de célébration</h2>
@@ -122,6 +196,8 @@ footer{padding:18px;text-align:center;background:#180910;color:#bca88b;font:9px 
 
 <div class="textile-band" aria-hidden="true"></div>
 <section class="reveal">
+  <img class="akan-watermark left" src="motifs/akan-4.png" alt="" aria-hidden="true">
+  <img class="akan-watermark right small" src="motifs/akan-1.png" alt="" aria-hidden="true">
   <div class="kicker">Parure & tradition</div>
   <div class="ornament">◆　✥　◆</div>
   <h2>Dress code</h2>
@@ -133,18 +209,27 @@ footer{padding:18px;text-align:center;background:#180910;color:#bca88b;font:9px 
   <a class="btn outline" href="https://wa.me/2250707849588" target="_blank" rel="noopener">Contacter pour le pagne</a>
 </section>
 
+
 <div class="textile-band" aria-hidden="true"></div>
 <section class="reveal">
+  <img class="akan-watermark left" src="motifs/akan-5.png" alt="" aria-hidden="true">
+  <img class="akan-watermark right small" src="motifs/akan-2.png" alt="" aria-hidden="true">
   <div class="kicker">Inspiration vestimentaire</div>
   <div class="ornament">✥　◆　✥</div>
   <h2>Outfit inspiration</h2>
   <div class="rule"></div>
-  <p class="intro">Pour celles et ceux qui souhaitent nous faire plaisir…</p>
-  <div class="inspiration">Les inspirations vestimentaires seront ajoutées ici.</div>
+  <p class="intro">Une touche de tradition, des couleurs et de l’élégance pour célébrer cette journée.</p>
+  <div class="symbol-divider" aria-hidden="true"><img src="motifs/akan-1.png" alt=""><img src="motifs/akan-5.png" alt=""><img src="motifs/akan-6.png" alt=""></div>
+  <div class="motif-strip" aria-label="Motifs géométriques inspirés des tissus akan">
+    <span>✥</span><span>◆</span><span>❖</span><span>✦</span><span>◆</span><span>✥</span>
+  </div>
+  
 </section>
 
 <div class="textile-band" aria-hidden="true"></div>
 <section class="reveal">
+  <img class="akan-watermark left" src="motifs/akan-6.png" alt="" aria-hidden="true">
+  <img class="akan-watermark right small" src="motifs/akan-3.png" alt="" aria-hidden="true">
   <div class="kicker">La famille vous attend</div>
   <div class="ornament">◆　✥　◆</div>
   <h2>Confirmez votre présence</h2>
@@ -155,15 +240,42 @@ footer{padding:18px;text-align:center;background:#180910;color:#bca88b;font:9px 
 
 <div class="textile-band" aria-hidden="true"></div>
 <section class="final reveal">
+  <img class="akan-watermark left" src="motifs/akan-1.png" alt="" aria-hidden="true">
+  <img class="akan-watermark right small" src="motifs/akan-4.png" alt="" aria-hidden="true">
   <div class="kicker">Avec tout notre cœur</div>
   <h2>Merci d'être<br>à nos côtés.</h2>
   <div class="rule"></div>
   <p class="intro">Votre présence à nos côtés rendra cette cérémonie encore plus précieuse.</p>
-  <div class="signature">Marie-Josée & Levry</div>
+  <div class="signature">Levry & Marie-Josée</div>
 </section>
-<footer>Marie-Josée & Levry · 30 janvier 2027</footer>
+<footer>Levry & Marie-Josée · 30 janvier 2027</footer>
 </main>
+
+<audio id="weddingMusic" src="hitslab-romantic-wedding-background-music-303830.mp3" loop preload="auto" autoplay></audio>
+<button class="audio-control" id="audioToggle" type="button" aria-label="Activer la musique">
+  <span class="audio-icon">♫</span><span id="audioLabel">Activer la musique</span>
+</button>
 <script>
+const music=document.getElementById("weddingMusic");
+const audioToggle=document.getElementById("audioToggle");
+const audioLabel=document.getElementById("audioLabel");
+function updateAudioButton(){
+ const playing=!music.paused && !music.muted;
+ audioLabel.textContent=playing ? "Couper la musique" : "Activer la musique";
+ audioToggle.setAttribute("aria-label", playing ? "Couper la musique" : "Activer la musique");
+}
+// Le navigateur peut autoriser la lecture automatique ou la bloquer selon ses règles.
+(async()=>{
+ try{music.muted=false; await music.play();}
+ catch(error){music.muted=true; try{await music.play();}catch(e){} }
+ updateAudioButton();
+})();
+audioToggle.addEventListener("click",async()=>{
+ if(music.paused || music.muted){
+   try{music.muted=false; await music.play();}catch(e){audioLabel.textContent="Touchez pour écouter";}
+ }else{music.pause();}
+ updateAudioButton();
+});
 const items=document.querySelectorAll('.reveal');
 if('IntersectionObserver' in window){
  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
