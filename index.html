@@ -230,6 +230,44 @@ section.ref-section:after{content:"✥";position:absolute;right:18px;top:18px;co
  .invitation-gate:not(.opening) .envelope-wrap,.invitation-gate:not(.opening) .envelope,.invitation-gate:not(.opening) .envelope-flap,.invitation-gate:not(.opening) .wax-seal,.invitation-gate:not(.opening) .open-prompt,.invitation-gate:not(.opening) .open-prompt:after{animation:none!important}
 }
 
+
+/* V14 — nouveaux fonds photo et galerie des mariés */
+.invitation-gate{
+ background:linear-gradient(180deg,rgba(40,20,43,.30),rgba(40,20,43,.56)),url('IMG_0500.webp') center 42%/cover no-repeat!important;
+}
+.invitation-gate:before{border-color:#FFB15F;background:rgba(82,53,118,.08)}
+.gate-caption,.gate-foot{color:#fff8f2;text-shadow:0 2px 9px #241632aa}
+.gate-names{color:#fff;text-shadow:0 2px 12px #241632aa}
+.gate-names span,.gate-subtitle{color:#ffd39b}
+.open-prompt{background:rgba(82,53,118,.82);color:#fff;border-color:#FFB15F}
+body{background:#2b1b35 url('IMG_0510.webp') center 30%/cover fixed no-repeat!important}
+body:before{background:linear-gradient(135deg,rgba(246,181,210,.66),rgba(255,248,243,.64),rgba(82,53,118,.58))!important}
+.page{background:rgba(255,249,243,.30)!important;backdrop-filter:blur(1px)}
+.hero{background:linear-gradient(180deg,rgba(255,249,243,.58),rgba(255,249,243,.78)),url('IMG_0510.webp') center 35%/cover no-repeat!important}
+.timeline-photo{animation:ceremonyDisc 12s linear infinite!important;transform-origin:center}
+.timeline-entry:nth-child(3) .timeline-photo{animation-duration:14s!important}
+.timeline-entry:nth-child(4) .timeline-photo{animation-duration:16s!important}
+.timeline-entry:nth-child(5) .timeline-photo{animation-duration:13s!important}
+.timeline-entry:nth-child(6) .timeline-photo{animation-duration:17s!important}
+.timeline-entry:nth-child(7) .timeline-photo{animation-duration:15s!important}
+@keyframes ceremonyDisc{to{transform:rotate(360deg)}}
+.gallery-section .gallery-launch{margin-top:18px}
+.gallery-modal{position:fixed;inset:0;z-index:1200;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(31,17,39,.88);backdrop-filter:blur(9px)}
+.gallery-modal.open{display:flex;animation:galleryFade .3s ease both}
+.gallery-panel{width:min(100%,520px);max-height:92svh;overflow:auto;position:relative;padding:22px 16px 18px;border:1px solid #d8a77a;border-radius:24px;background:linear-gradient(145deg,#fffaf5,#f6e5ed);color:#523576;box-shadow:0 24px 70px #0008;text-align:center}
+.gallery-close{position:absolute;right:12px;top:10px;width:38px;height:38px;border:1px solid #c99b77;border-radius:50%;background:#fff;color:#523576;font:24px Arial;cursor:pointer}
+.gallery-title{font:italic 30px 'Great Vibes',cursive;margin:5px 42px 4px;color:#70402f}
+.gallery-count{font:12px Arial,sans-serif;letter-spacing:.12em;color:#9a765e;margin-bottom:13px}
+.gallery-stage{position:relative;display:flex;align-items:center;justify-content:center;min-height:300px}
+.gallery-stage img{display:block;width:100%;height:min(58svh,470px);object-fit:contain;border-radius:15px;background:#2d1c36;box-shadow:0 10px 28px #52357622}
+.gallery-nav{display:flex;justify-content:center;align-items:center;gap:18px;margin:14px 0}
+.gallery-nav button{width:44px;height:44px;border:1px solid #b98c68;border-radius:50%;background:#fff;color:#523576;font-size:23px;cursor:pointer}
+.gallery-dots{display:flex;justify-content:center;gap:7px;flex-wrap:wrap}
+.gallery-dots button{width:7px;height:7px;padding:0;border:0;border-radius:50%;background:#c7a6b1;cursor:pointer}
+.gallery-dots button.active{width:22px;border-radius:8px;background:#cf357a}
+@keyframes galleryFade{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.timeline-photo{animation:none!important}.gallery-modal.open{animation:none}}
+
 </style>
 
 <style>
@@ -366,13 +404,17 @@ footer{border-radius:0 0 22px 22px;margin:0 0 4px}
 <section class="ref-section reveal"><div class="kicker">Le grand jour approche</div><h2>Le compte à rebours</h2><p class="small">Chaque instant nous rapproche de cette belle journée.</p><div class="countdown"><div><strong id="days">--</strong><span>Jours</span></div><div><strong id="hours">--</strong><span>Heures</span></div><div><strong id="minutes">--</strong><span>Min</span></div><div><strong id="seconds">--</strong><span>Sec</span></div></div></section>
 <div class="textile-band"></div>
 <section class="ref-section reveal"><div class="kicker">Notre journée</div><h2>Déroulé de la cérémonie</h2>
-  <div class="timeline-entry"><div class="timeline-photo">✥</div><div class="timeline-copy"><div class="date-label"><span class="event-time">09h00</span> · Premier temps fort</div><h3>Accueil des familles</h3><p>Les familles se retrouvent pour ouvrir ensemble cette journée de tradition.</p></div></div>
-  <div class="timeline-entry"><div class="timeline-photo">◆</div><div class="timeline-copy"><div class="date-label"><span class="event-time">10h30</span> · Tradition &amp; coutume</div><h3>Les pourparlers et la remise de la dot</h3><p>Un moment symbolique au cœur de la célébration traditionnelle.</p></div></div>
-  <div class="timeline-entry"><div class="timeline-photo">❖</div><div class="timeline-copy"><div class="date-label"><span class="event-time">12h30</span> · Convivialité</div><h3>Accueil des invités à la réception</h3><p>Un temps de partage et de réjouissance avec les proches.</p></div></div>
-  <div class="timeline-entry"><div class="timeline-photo">✦</div><div class="timeline-copy"><div class="date-label"><span class="event-time">13h30</span> · Le moment des mariés</div><h3>Accueil des mariés</h3><p>Place à l'entrée et à la célébration des mariés.</p></div></div>
-  <div class="timeline-entry"><div class="timeline-photo">♫</div><div class="timeline-copy"><div class="date-label"><span class="event-time">16h00</span> · Fête &amp; ambiance</div><h3>Bal poussière</h3><p>La fête se poursuit dans la joie et la bonne humeur.</p></div></div>
-  <div class="timeline-entry"><div class="timeline-photo">♡</div><div class="timeline-copy"><div class="date-label"><span class="event-time">17h00</span> · Fin de cérémonie</div><h3>Fin de la cérémonie</h3><p>Fin de cette belle journée passée ensemble.</p></div></div>
+  <div class="timeline-entry"><div class="timeline-photo" aria-hidden="true">✥</div><div class="timeline-copy"><div class="date-label"><span class="event-time">09h00</span> · Premier temps fort</div><h3>Accueil des familles</h3><p>Les familles se retrouvent pour ouvrir ensemble cette journée de tradition.</p></div></div>
+  <div class="timeline-entry"><div class="timeline-photo" aria-hidden="true">◆</div><div class="timeline-copy"><div class="date-label"><span class="event-time">10h30</span> · Tradition &amp; coutume</div><h3>Les pourparlers et la remise de la dot</h3><p>Un moment symbolique au cœur de la célébration traditionnelle.</p></div></div>
+  <div class="timeline-entry"><div class="timeline-photo" aria-hidden="true">❖</div><div class="timeline-copy"><div class="date-label"><span class="event-time">12h30</span> · Convivialité</div><h3>Accueil des invités à la réception</h3><p>Un temps de partage et de réjouissance avec les proches.</p></div></div>
+  <div class="timeline-entry"><div class="timeline-photo" aria-hidden="true">✦</div><div class="timeline-copy"><div class="date-label"><span class="event-time">13h30</span> · Le moment des mariés</div><h3>Accueil des mariés</h3><p>Place à l'entrée et à la célébration des mariés.</p></div></div>
+  <div class="timeline-entry"><div class="timeline-photo" aria-hidden="true">♫</div><div class="timeline-copy"><div class="date-label"><span class="event-time">16h00</span> · Fête &amp; ambiance</div><h3>Bal poussière</h3><p>La fête se poursuit dans la joie et la bonne humeur.</p></div></div>
+  <div class="timeline-entry"><div class="timeline-photo" aria-hidden="true">♡</div><div class="timeline-copy"><div class="date-label"><span class="event-time">17h00</span> · Fin de cérémonie</div><h3>Fin de la cérémonie</h3><p>Fin de cette belle journée passée ensemble.</p></div></div>
 </section>
+
+
+<div class="textile-band"></div>
+<section class="ref-section reveal gallery-section"><div class="kicker">Nos plus beaux souvenirs</div><h2>Galerie des mariés</h2><p class="intro">Quelques instants précieux à découvrir et à faire défiler.</p><button class="btn gallery-launch" id="openGallery" type="button">Découvrir nos photos</button></section>
 
 <div class="textile-band"></div>
 <section class="ref-section reveal"><div class="kicker">Info réception</div><h2>Retrouvons-nous à</h2><div class="place">JARDIN KALY</div><p class="intro">Nous serons heureux de vous accueillir pour partager cette journée avec vous.</p><a class="btn" href="https://maps.app.goo.gl/9a3oUhEd8ajQQ8Kj6?g_st=iw" target="_blank" rel="noopener">Voir sur Google Maps</a><p class="small">Pour votre itinéraire, ouvrez le lien Google Maps.</p></section>
@@ -389,6 +431,17 @@ footer{border-radius:0 0 22px 22px;margin:0 0 4px}
 <section class="final reveal"><div class="kicker">Le mot des mariés</div><h2>Merci d'être<br>à nos côtés.</h2><div class="rule"></div><p class="intro">Votre présence à nos côtés rendra cette cérémonie encore plus précieuse.</p><div class="signature">Marie-Josée &amp; Levry</div></section>
 <footer>Marie-Josée &amp; Levry · 30 janvier 2027</footer>
 </main>
+
+<div class="gallery-modal" id="galleryModal" role="dialog" aria-modal="true" aria-label="Galerie photos des mariés">
+ <div class="gallery-panel">
+  <button class="gallery-close" id="closeGallery" type="button" aria-label="Fermer la galerie">×</button>
+  <div class="gallery-title">Marie-Josée &amp; Levry</div><div class="gallery-count" id="galleryCount">PHOTO 1 / 8</div>
+  <div class="gallery-stage"><img id="galleryImage" src="akan-1.png" alt="Photo des mariés"></div>
+  <div class="gallery-nav"><button id="galleryPrev" type="button" aria-label="Photo précédente">‹</button><button id="galleryNext" type="button" aria-label="Photo suivante">›</button></div>
+  <div class="gallery-dots" id="galleryDots"></div>
+ </div>
+</div>
+
 <audio id="weddingMusic" src="musique-mariage-josey-dobet-gnahore.mp3" loop preload="auto"></audio><button class="audio-control" id="audioToggle" type="button" aria-label="Activer la musique"><span class="audio-icon">♫</span><span id="audioLabel">Activer la musique</span></button>
 <script>
 const music=document.getElementById('weddingMusic'),gate=document.getElementById('invitationGate'),content=document.getElementById('invitationContent'),openBtn=document.getElementById('openInvitation'),promptBtn=document.getElementById('openPrompt');let opened=false;
@@ -397,4 +450,18 @@ openBtn.addEventListener('click',revealInvitation);promptBtn.addEventListener('c
 const toggle=document.getElementById('audioToggle'),label=document.getElementById('audioLabel');function updateAudio(){let playing=!music.paused&&!music.muted;label.textContent=playing?'Couper la musique':'Activer la musique';toggle.setAttribute('aria-label',playing?'Couper la musique':'Activer la musique')}updateAudio();toggle.addEventListener('click',async()=>{if(music.paused||music.muted){try{music.muted=false;await music.play()}catch(e){label.textContent='Touchez pour écouter'}}else music.pause();updateAudio()});
 const target=new Date('2027-01-30T00:00:00+00:00');function countdown(){let diff=Math.max(0,target-new Date()),d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),m=Math.floor(diff%3600000/60000),s=Math.floor(diff%60000/1000);document.getElementById('days').textContent=d;document.getElementById('hours').textContent=h;document.getElementById('minutes').textContent=m;document.getElementById('seconds').textContent=s}countdown();setInterval(countdown,1000);
 const reveals=document.querySelectorAll('.reveal');if('IntersectionObserver'in window){let io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.1});reveals.forEach(x=>io.observe(x))}else reveals.forEach(x=>x.classList.add('visible'));
+
+const galleryFiles=['akan-1.png','akan-2.png','akan-3.png','akan-4.png','akan-5.png','akan-6.png','akan-7.png','akan-8.png'];
+const galleryModal=document.getElementById('galleryModal'),galleryImage=document.getElementById('galleryImage'),galleryCount=document.getElementById('galleryCount'),galleryDots=document.getElementById('galleryDots');
+let galleryIndex=0;
+function showGalleryPhoto(i){galleryIndex=(i+galleryFiles.length)%galleryFiles.length;galleryImage.src=galleryFiles[galleryIndex];galleryCount.textContent='PHOTO '+(galleryIndex+1)+' / '+galleryFiles.length;galleryDots.querySelectorAll('button').forEach((b,n)=>b.classList.toggle('active',n===galleryIndex))}
+galleryFiles.forEach((_,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Afficher la photo '+(i+1));b.addEventListener('click',()=>showGalleryPhoto(i));galleryDots.appendChild(b)});
+document.getElementById('openGallery').addEventListener('click',()=>{galleryModal.classList.add('open');galleryModal.setAttribute('aria-hidden','false');showGalleryPhoto(0);document.body.style.overflow='hidden'});
+function closeGallery(){galleryModal.classList.remove('open');galleryModal.setAttribute('aria-hidden','true');document.body.style.overflow=''}
+document.getElementById('closeGallery').addEventListener('click',closeGallery);
+document.getElementById('galleryPrev').addEventListener('click',()=>showGalleryPhoto(galleryIndex-1));
+document.getElementById('galleryNext').addEventListener('click',()=>showGalleryPhoto(galleryIndex+1));
+galleryModal.addEventListener('click',e=>{if(e.target===galleryModal)closeGallery()});
+document.addEventListener('keydown',e=>{if(!galleryModal.classList.contains('open'))return;if(e.key==='Escape')closeGallery();if(e.key==='ArrowLeft')showGalleryPhoto(galleryIndex-1);if(e.key==='ArrowRight')showGalleryPhoto(galleryIndex+1)});
+
 </script></body></html>
