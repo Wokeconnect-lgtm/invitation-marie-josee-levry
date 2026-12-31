@@ -268,6 +268,50 @@ body:before{background:linear-gradient(135deg,rgba(246,181,210,.66),rgba(255,248
 @keyframes galleryFade{from{opacity:0}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.timeline-photo{animation:none!important}.gallery-modal.open{animation:none}}
 
+
+/* AJUSTEMENTS V13 — photos des mariés, galerie et déroulé animé */
+body{background:#241632!important}
+body:before{background:linear-gradient(135deg,rgba(246,181,210,.30),rgba(255,123,33,.16),rgba(82,53,118,.40))!important}
+.invitation-gate{
+ background:linear-gradient(145deg,rgba(36,22,50,.42),rgba(36,22,50,.62)),url('./photo-enveloppe.webp') center 42%/cover no-repeat!important;
+ color:#fff8f3!important;
+}
+.invitation-gate:before{border-color:#FFB36F!important}
+.gate-caption,.gate-foot{color:#fff1e7!important;text-shadow:0 2px 8px #241632aa}
+.gate-names{color:#fff8f3!important;text-shadow:0 2px 12px #241632aa}
+.gate-names span,.gate-subtitle{color:#ffd0a5!important}
+.open-prompt{color:#523576!important}
+.hero{
+ background:linear-gradient(145deg,rgba(82,53,118,.50),rgba(36,22,50,.62)),url('./photo-interieur.webp') center 38%/cover no-repeat!important;
+}
+.hero:before{background:rgba(36,22,50,.12)}
+.hero .pattern{opacity:.10!important}
+.hero-content h1,.hero-content .eyebrow,.hero-content .subtitle,.hero-content .date,.hero-content .scroll{ text-shadow:0 2px 12px rgba(36,22,50,.65)}
+/* Les six pictogrammes tournent doucement comme un disque */
+.timeline-photo{animation:timelineDisc 9s linear infinite;transform-origin:center}
+.timeline-entry:nth-of-type(2) .timeline-photo{animation-delay:-1.5s}
+.timeline-entry:nth-of-type(3) .timeline-photo{animation-delay:-3s}
+.timeline-entry:nth-of-type(4) .timeline-photo{animation-delay:-4.5s}
+.timeline-entry:nth-of-type(5) .timeline-photo{animation-delay:-6s}
+.timeline-entry:nth-of-type(6) .timeline-photo{animation-delay:-7.5s}
+@keyframes timelineDisc{to{transform:rotate(360deg)}}
+.timeline-photo{font-size:27px}
+.timeline-entry:nth-of-type(1) .timeline-photo{font-size:0}
+.timeline-entry:nth-of-type(1) .timeline-photo:before{content:"♧";font-size:28px}
+.timeline-entry:nth-of-type(2) .timeline-photo{font-size:0}
+.timeline-entry:nth-of-type(2) .timeline-photo:before{content:"◆";font-size:26px}
+.timeline-entry:nth-of-type(3) .timeline-photo{font-size:0}
+.timeline-entry:nth-of-type(3) .timeline-photo:before{content:"♧";font-size:28px}
+.timeline-entry:nth-of-type(4) .timeline-photo{font-size:0}
+.timeline-entry:nth-of-type(4) .timeline-photo:before{content:"♥";font-size:28px}
+.timeline-entry:nth-of-type(5) .timeline-photo{font-size:0}
+.timeline-entry:nth-of-type(5) .timeline-photo:before{content:"♫";font-size:28px}
+.timeline-entry:nth-of-type(6) .timeline-photo{font-size:0}
+.timeline-entry:nth-of-type(6) .timeline-photo:before{content:"✦";font-size:28px}
+/* Galerie plein écran : navigation tactile, clavier et pastilles déjà prévues */
+.gallery-stage img{max-height:68vh;object-fit:contain}
+@media(prefers-reduced-motion:reduce){.timeline-photo,.timeline-entry .timeline-photo:before{animation:none!important}}
+
 </style>
 
 <style>
